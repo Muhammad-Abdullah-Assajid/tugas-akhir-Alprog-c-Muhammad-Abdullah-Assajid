@@ -1,0 +1,5 @@
+# jangan unggah file hasil kompilasi
+*.exe
+*.out
+a.out
+evaluasi-lari

@@ -1,0 +1,11 @@
+# Catatan Proses
+- Mencari masalah sehari-hari yang dapat di atasi dengan program bahasa C, akhirnya saya memilih program evaluasi lari
+- sebelum membuat program saya memikirkan terlebih dahulu konsep programnya nanti akan seperti apa
+- Menentukan input, proses, dan output
+- membuat berbagai function yang di butuhkan
+- membuat tampilan menu untuk user memilih menu ke berapa. ini di buat menggunakan seitch case
+- membuat menu muncul berulang selama user belum memilih angka 4
+- membuat case 1 yaitu ketika user memilih menu 1 user di minta memasukan data lari nya. ini di buat menggunakan function yang mengambil data dannya dari input main supaya nanti data nya bisa di panggil dengan mudah
+- membuat case 2 yaitu ketika user memilih menu 2 maka program akan memanggil fuction yang menyimpan data tadi untuk menampilkan semua data sekaligus hasil dari perhitungan pace
+- membuat case 3 yaitu ketika user memilih menu 3 maka user akan masuk ke menu lain dan di minta untuk menginputkan saran dari segi apa yang ia inginkan. setelah itu program akan menampilkan data asli, data yang telah di urutkan dari terkecil, dan juga saran. selain itu program juga menanyakan apakah user memiliki target, jika iya maka user akan di minta menginputkan batas minimal target atau batas maksimum (khusus pace) lalu program akan menampilkan hasil pencariannya. jika tidak maka user di bawa kembali ke menu awal
+- membuat case yaitu ketika user memilih menu 4 maka akan muncul tulisan "Program selesai. Tetap semangat lari!" dan program selesai 
